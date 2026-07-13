@@ -1,0 +1,27 @@
+## STM32CubeMX / CubeIDE Build Artifacts
+**/Debug/
+**/Release/
+**/*.o
+**/*.d
+**/*.su
+**/*.elf
+**/*.map
+**/*.hex
+**/*.bin
+
+## CubeIDE Local Configuration and Logs
+**/.assignment
+**/.settings/
+**/*.launch
+
+## Proteus Simulation Cache & Temporary Files
+**/Proteus/*.pwi
+**/Proteus/*.bak
+**/Proteus/*.pdf
+**/Proteus/Last Loaded*
+
+## OS and General Temp Files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
